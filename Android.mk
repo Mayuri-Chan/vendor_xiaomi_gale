@@ -7,7 +7,7 @@ LOCAL_PATH := $(call my-dir)
 ifeq ($(TARGET_DEVICE),gale)
 
 $(call add-radio-file-sha1-checked,radio/gz.img,687ece5c7e5841ba343297986379b292e6b4a85d)
-$(call add-radio-file-sha1-checked,radio/lk.img,d3a0a6e5a05919c9f85aab7e96da40d44098318e)
+$(call add-radio-file-sha1-checked,radio/lk.img,169c6781b91b839067d2a9d57d01f3106db02667)
 $(call add-radio-file-sha1-checked,radio/logo.img,a0b33f7ff57eeab7d207186443aef102ddceaf89)
 $(call add-radio-file-sha1-checked,radio/md1img.img,4fd55b3809e75f1c49077cb3b0a2301a0259b2d5)
 $(call add-radio-file-sha1-checked,radio/preloader_raw.img,78a8ddd35337301afbfe1d1f80bdea7e690bc9aa)
